@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — Online Agency</title>
+  <link rel="icon" type="image/png" href="assets/img/81b8f281-7775-42f9-b4dd-ba740bc0572a.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@500;600;700&family=Open+Sans:wght@400;500;600;700&family=Roboto:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="oa-header" id="masthead">
+    <div class="oa-header-inner">
+      <a href="index.html" class="oa-logo-link" aria-label="Online Agency Home">
+        <img src="assets/img/81b8f281-7775-42f9-b4dd-ba740bc0572a.png" alt="OA Online Agency" class="oa-logo-img">
+      </a>
+
+      <nav class="oa-nav" aria-label="Primary Menu">
+        <ul class="oa-nav-list">
+          <li class="oa-nav-item"><a href="index.html" class="oa-nav-link">Home</a></li>
+          <li class="oa-nav-item"><a href="about.html" class="oa-nav-link">About</a></li>
+          <li class="oa-nav-item">
+            <a href="services.html" class="oa-nav-link oa-dropdown-toggle" data-oa-desktop-drop aria-expanded="false">
+              <span>Services</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <ul class="oa-submenu">
+              <li><a href="seo.html">SEO</a></li>
+              <li><a href="social-media-marketing.html">Social Media Marketing</a></li>
+              <li><a href="e-mail-marketing.html">E-mail Marketing</a></li>
+              <li><a href="google-ads.html">Google Ads</a></li>
+              <li><a href="performance-marketing.html">Performance Marketing</a></li>
+              <li><a href="website-design.html">Website Design</a></li>
+              <li><a href="content-marketing.html">Content Marketing</a></li>
+              <li><a href="analytics-reporting.html">Analytics &amp; Reporting</a></li>
+            </ul>
+          </li>
+          <li class="oa-nav-item"><a href="portfolio.html" class="oa-nav-link">Portfolio</a></li>
+          <li class="oa-nav-item"><a href="blog.html" class="oa-nav-link is-active">Blog</a></li>
+          <li class="oa-nav-item"><a href="contact-us.html" class="oa-nav-link">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="oa-header-actions">
+        <div class="oa-header-cta-wrap">
+          <a href="contact-us.html" class="oa-cta-btn">
+            <span>Get a free quote</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+        <button type="button" id="oaMenuToggle" class="oa-menu-toggle" aria-expanded="false" aria-controls="oaMobileDrawer" aria-label="Toggle navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="oa-mobile-drawer" id="oaMobileDrawer">
+      <ul class="oa-mobile-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li>
+          <div class="oa-mobile-link-row">
+            <a href="services.html">Services</a>
+            <button type="button" class="oa-mobile-sub-btn" data-oa-mobile-sub-toggle aria-expanded="false" aria-controls="oaMobileServicesSub" aria-label="Expand Services submenu">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+          </div>
+          <ul class="oa-mobile-submenu" id="oaMobileServicesSub">
+            <li><a href="seo.html">SEO</a></li>
+            <li><a href="social-media-marketing.html">Social Media Marketing</a></li>
+            <li><a href="e-mail-marketing.html">E-mail Marketing</a></li>
+            <li><a href="google-ads.html">Google Ads</a></li>
+            <li><a href="performance-marketing.html">Performance Marketing</a></li>
+            <li><a href="website-design.html">Website Design</a></li>
+            <li><a href="content-marketing.html">Content Marketing</a></li>
+            <li><a href="analytics-reporting.html">Analytics &amp; Reporting</a></li>
+          </ul>
+        </li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="blog.html" class="is-active">Blog</a></li>
+        <li><a href="contact-us.html">Contact Us</a></li>
+      </ul>
+      <a href="contact-us.html" class="oa-cta-btn" style="width:100%;">Get a free quote</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="oa-hero-blog-wave">
+      <div class="oa-container">
+        <div class="oa-grid-2">
+          <div>
+            <p class="oa-eyebrow">Insights &amp; Ideas</p>
+            <h1 class="oa-h1">Our Blog</h1>
+            <p class="oa-lead">Tips, Trends and Ideas to help you to grow your brand in the digital world.</p>
+            <a href="contact-us.html" class="oa-btn-pill-blue">Let's grow together</a>
+          </div>
+          <div class="oa-cloud-masked">
+            <img src="assets/img/hero-sections-.png" alt="Small Steps Big Results — Online Agency Insights">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 Featured Blog Cards -->
+    <section class="oa-section">
+      <div class="oa-container">
+        <div class="oa-grid-3">
+          <article class="oa-blog-card">
+            <div class="oa-blog-thumb"><img src="assets/img/digital-marketing-image-1.png" alt="Digital Marketing"></div>
+            <div class="oa-blog-body">
+              <span class="oa-blog-cat">Digital Marketing</span>
+              <h3>Top Digital Marketing trends to watch in 2025.</h3>
+              <p>Stay ahead with the latest digital marketing trends that can help your business grow faster in 2025</p>
+              <div class="oa-blog-meta">
+                <span>Sept 12,2025</span>
+                <span>5 min read</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="oa-blog-card">
+            <div class="oa-blog-thumb"><img src="assets/img/brand-trust.png" alt="Branding"></div>
+            <div class="oa-blog-body">
+              <span class="oa-blog-cat">Branding</span>
+              <h3>How to build brand people trust</h3>
+              <p>Discover key strategies to build strong brand identity and create lasting customer trust</p>
+              <div class="oa-blog-meta">
+                <span>Sept 8 ,2025</span>
+                <span>5 min read</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="oa-blog-card">
+            <div class="oa-blog-thumb"><img src="assets/img/web-development.png" alt="Web Development"></div>
+            <div class="oa-blog-body">
+              <span class="oa-blog-cat">Web Development</span>
+              <h3>Why a fast website matters to your business.</h3>
+              <p>A faster , smoother website leads to better user experience , higher converson and more sales .</p>
+              <div class="oa-blog-meta">
+                <span>Sept 8 ,2025</span>
+                <span>5 min read</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="oa-blog-card">
+            <div class="oa-blog-thumb"><img src="assets/img/business-growth.png" alt="Business Growth"></div>
+            <div class="oa-blog-body">
+              <span class="oa-blog-cat">Business Growth</span>
+              <h3>Proven strategies to grow your business online.</h3>
+              <p>Explore expert tips and actionable strategies to take your business to the next level.</p>
+              <div class="oa-blog-meta">
+                <span>Sept 12,2025</span>
+                <span>5 min read</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="oa-blog-card">
+            <div class="oa-blog-thumb"><img src="assets/img/agency-life.png" alt="Agency Life"></div>
+            <div class="oa-blog-body">
+              <span class="oa-blog-cat">Agency Life</span>
+              <h3>Behind the Scenes: Life at our agency .</h3>
+              <p>Take a look inside our creative process team culture and what drives us every day.</p>
+              <div class="oa-blog-meta">
+                <span>Sept 12,2025</span>
+                <span>5 min read</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="oa-blog-card">
+            <div class="oa-blog-thumb"><img src="assets/img/content-marketing-1.png" alt="Content Marketing"></div>
+            <div class="oa-blog-body">
+              <span class="oa-blog-cat">Content Marketing</span>
+              <h3>Content marketing ideas that actually work</h3>
+              <p>Get inspired with content ideas that engage,convert and grow your audience</p>
+              <div class="oa-blog-meta">
+                <span>Sept 12,2025</span>
+                <span>5 min read</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Published Full Guides (WP Posts #6 & #8) -->
+    <section class="oa-section oa-section--ice">
+      <div class="oa-container">
+        <div class="oa-grid-2" style="align-items:start;">
+          <article class="oa-article-card">
+            <span class="oa-blog-cat">Featured Guide</span>
+            <h3>Creating a Website for Your Ajmer Marketing Agency</h3>
+            <h4>Why a Strong Online Presence Matters</h4>
+            <p>In today's competitive market, establishing a robust online presence is crucial for any marketing agency located in Ajmer. A well-designed website serves as a digital storefront, showcasing your agency's capabilities while attracting potential clients. It is essential to highlight your services, case studies, and client testimonials to build trust and credibility.</p>
+            <h4>Essential Elements of Your Marketing Agency Website</h4>
+            <p>Your website should include in-depth information about the services you offer, such as digital marketing, social media management, and search engine optimization. Additionally, featuring case studies that detail successful campaigns will help illustrate your agency's expertise and problem-solving abilities. Be sure to include engaging client testimonials, as they provide social proof and can influence new clients' decisions.</p>
+            <h4>Maximizing Visibility with SEO</h4>
+            <p>To ensure your site ranks well in Ajmer's local search results, implementing the best keywords is vital. Consider using phrases related to marketing services, Ajmer, and area-specific phrases. Regularly posting on your blog about marketing tips not only adds fresh content to your website but also helps with SEO, making it easier for potential clients in Ajmer to find you. Your blog can showcase insights and strategies that appeal to your target audience, cementing your position as a thought leader.</p>
+            <p>Finally, make sure to provide clear contact information on every page, allowing potential clients to reach out easily. A comprehensive and user-friendly website can significantly enhance your marketing agency's visibility and client base in Ajmer.</p>
+          </article>
+
+          <article class="oa-article-card">
+            <span class="oa-blog-cat">Featured Guide</span>
+            <h3>Creating a Website for Your Marketing Agency in Ajmer</h3>
+            <h4>Why a Website is Essential for Your Marketing Agency</h4>
+            <p>In today's digital age, having a robust online presence is critical for any marketing agency, especially those located in Ajmer. A well-designed website serves as your agency's digital storefront, showcasing your services and capabilities. Additionally, it acts as a hub for potential clients to learn more about what you offer.</p>
+            <h4>Key Components of Your Marketing Agency's Website</h4>
+            <p>To establish a compelling online presence, your website should include detailed information about the services your agency provides. Explain how your expertise in marketing can address clients' needs. Furthermore, incorporating case studies showcasing successful campaigns will emphasize your effectiveness and reliability. This aids in building trust with prospective clients.</p>
+            <h4>Engaging Content and Testimonials</h4>
+            <p>Including client testimonials on your website can significantly enhance credibility. Satisfied clients sharing their experiences will resonate with visitors and encourage them to reach out. Moreover, establishing a blog dedicated to sharing marketing tips can further position your agency as a thought leader in Ajmer. Regularly updated content not only keeps your audience engaged but also helps improve your local SEO through targeted keywords.</p>
+            <p>Don't forget to add a contact section, making it easy for interested potential clients to reach out to you for inquiries or consultations. By focusing on these essential elements, your marketing agency's website can effectively attract and convert visitors into clients.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Banner (#0050C4) -->
+    <section class="oa-section">
+      <div class="oa-container">
+        <div class="oa-newsletter-bar">
+          <div>
+            <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#B9DDFD;">Stay Updated</p>
+            <h2 style="margin:0 0 8px;font-size:clamp(1.6rem,3vw,2.2rem);">Get your latest insights delivered to your inbox.</h2>
+            <p style="margin:0;color:#E2E8F0;">Join our newsletter for expert tips, trends and updates.</p>
+          </div>
+          <div>
+            <form class="oa-newsletter-form" data-oa-newsletter-form novalidate>
+              <label for="blogNewsletterEmail" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;">Email address</label>
+              <input id="blogNewsletterEmail" type="email" required placeholder="Enter your email address">
+              <button type="submit" class="oa-btn-white">Subscribe</button>
+            </form>
+            <div id="oaNewsletterStatus" class="oa-form-status" role="status" aria-live="polite" style="margin-top:10px;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="oa-footer">
+    <div class="oa-footer-main">
+      <div>
+        <a href="index.html" aria-label="Online Agency Home">
+          <img src="assets/img/81b8f281-7775-42f9-b4dd-ba740bc0572a.png" alt="Online Agency" class="oa-footer-logo">
+        </a>
+        <p class="oa-footer-address">2nd floor, Janana Hospital Road, opposite of Equitas Small Finance Bank, Lohagal, Ajmer, Rajasthan 305001</p>
+      </div>
+
+      <div>
+        <h3 class="oa-footer-heading">Reach Us At</h3>
+        <ul class="oa-footer-links">
+          <li><a href="mailto:help.online.agency@gmail.com">help.online.agency@gmail.com</a></li>
+          <li><a href="tel:+918005906390">+91-8005906390</a></li>
+          <li><a href="tel:+918114456687">+91-8114456687</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="oa-footer-heading">Connect With Us</h3>
+        <div class="oa-social-row">
+          <a href="https://www.facebook.com/profile.php?id=61581818370419" target="_blank" rel="noopener" class="oa-social-btn oa-social-btn--fb" aria-label="Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+          </a>
+          <a href="https://www.instagram.com/on.line.agency?igsh=MXFiMmNiaWEzeXN4MA%3D%3D&utm_source=qr" target="_blank" rel="noopener" class="oa-social-btn oa-social-btn--ig" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          </a>
+        </div>
+        <ul class="oa-footer-links">
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact-us.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="oa-footer-bottom">
+      Copyright © 2026 Online Agency | Powered by Online Agency
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
