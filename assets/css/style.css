@@ -603,7 +603,7 @@ button {
 }
 
 .oa-why-hero {
-  background-image: url("../img/a42f1d2e-c661-4a42-9e3c-44a4e7083414.webp");
+  background-image: url("../img/why-choose-us-wave-background.webp");
   background-repeat: no-repeat;
   background-position: right center;
   background-size: contain;
@@ -655,7 +655,7 @@ button {
 /* ==================== Inner Page Heroes & Services Grid ==================== */
 .oa-hero-dark-wave {
   background-color: #062B68;
-  background-image: linear-gradient(95deg, rgba(4, 24, 68, 0.72) 0%, rgba(4, 24, 68, 0.35) 100%), url("../img/97da1f17-68e7-4605-af03-acba347160c8.webp");
+  background-image: linear-gradient(95deg, rgba(4, 24, 68, 0.72) 0%, rgba(4, 24, 68, 0.35) 100%), url("../img/services-hero-dark-wave-background.webp");
   background-size: cover;
   background-position: center;
   color: var(--oa-white);
@@ -664,7 +664,7 @@ button {
 
 .oa-hero-blue-wave {
   background-color: #0A4AC8;
-  background-image: linear-gradient(100deg, rgba(6, 36, 108, 0.55) 0%, rgba(6, 36, 108, 0.25) 100%), url("../img/background-of-hero-section.webp");
+  background-image: linear-gradient(100deg, rgba(6, 36, 108, 0.55) 0%, rgba(6, 36, 108, 0.25) 100%), url("../img/blue-wave-hero-background.webp");
   background-size: cover;
   background-position: center;
   color: var(--oa-white);
@@ -673,7 +673,7 @@ button {
 
 .oa-hero-cobalt {
   background-color: #083996;
-  background-image: linear-gradient(100deg, rgba(4, 24, 74, 0.58) 0%, rgba(4, 24, 74, 0.25) 100%), url("../img/background-image.webp");
+  background-image: linear-gradient(100deg, rgba(4, 24, 74, 0.58) 0%, rgba(4, 24, 74, 0.25) 100%), url("../img/cobalt-blue-abstract-hero-background.webp");
   background-size: cover;
   background-position: center;
   color: var(--oa-white);
@@ -682,7 +682,7 @@ button {
 
 .oa-hero-light-dots {
   background-color: #F8FAFC;
-  background-image: url("../img/f473252d-322a-454d-befb-162fdddfff76-1.webp");
+  background-image: url("../img/light-wave-dots-hero-background.webp");
   background-size: cover;
   background-position: center;
   color: var(--oa-ink);
@@ -691,7 +691,7 @@ button {
 
 .oa-hero-sky-wave {
   background-color: #E7F3FE;
-  background-image: url("../img/2041318d-c58e-4b11-834a-a008f5938559.webp");
+  background-image: url("../img/sky-blue-wave-hero-background.webp");
   background-size: cover;
   background-position: center;
   padding: clamp(44px, 6vw, 72px) 0;
@@ -699,7 +699,7 @@ button {
 
 .oa-hero-blog-wave {
   background-color: #EFF7FE;
-  background-image: url("../img/7a4f6de2-74e0-4dba-99aa-c856e7fb6065.webp");
+  background-image: url("../img/blog-sky-wave-hero-background.webp");
   background-size: cover;
   background-position: center;
   padding: clamp(44px, 6vw, 72px) 0;
@@ -707,7 +707,7 @@ button {
 
 .oa-hero-contact-bg {
   background-color: #0B2559;
-  background-image: linear-gradient(95deg, rgba(6, 14, 46, 0.72) 0%, rgba(6, 14, 46, 0.52) 100%), url("../img/contct-us-background.webp");
+  background-image: linear-gradient(95deg, rgba(6, 14, 46, 0.72) 0%, rgba(6, 14, 46, 0.52) 100%), url("../img/contact-us-hero-background.webp");
   background-size: cover;
   background-position: center;
   color: var(--oa-white);
@@ -1259,7 +1259,7 @@ button {
 
 .oa-process-wave {
   background-color: var(--oa-ice-light);
-  background-image: url("../img/090db67e-d9fa-4ba0-a475-0ac11287f000.webp");
+  background-image: url("../img/seo-process-wave-background.webp");
   background-size: cover;
   background-position: center;
 }
